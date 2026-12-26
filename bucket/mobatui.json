@@ -1,12 +1,12 @@
 {
-    "version": "0.2.2",
+    "version": "0.2.3",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Eion21/mobatui/releases/download/v0.2.2/mobatui_0.2.2_windows_amd64.zip",
+            "url": "https://github.com/Eion21/mobatui/releases/download/v0.2.3/mobatui_0.2.3_windows_amd64.zip",
             "bin": [
                 "mobatui.exe"
             ],
-            "hash": "e104875b13129490d3da4bd74f1e7a209a55af51aa13e633a8b99112758e61db"
+            "hash": "f118f5085c4d4132b4696f6d1cebc4e27f4c9717e2662e0b59391bab08555fed"
         }
     },
     "homepage": "https://github.com/Eion21/mobatui",
