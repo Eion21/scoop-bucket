@@ -1,0 +1,15 @@
+{
+    "version": "0.2.2",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/Eion21/mobatui/releases/download/v0.2.2/mobatui_0.2.2_windows_amd64.zip",
+            "bin": [
+                "mobatui.exe"
+            ],
+            "hash": "e104875b13129490d3da4bd74f1e7a209a55af51aa13e633a8b99112758e61db"
+        }
+    },
+    "homepage": "https://github.com/Eion21/mobatui",
+    "license": "MIT",
+    "description": "MOBA builds and stats for Deadlock and League of Legends in your terminal"
+}
